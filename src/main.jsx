@@ -5,7 +5,7 @@ import App from "./App";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
+  <BrowserRouter basename="/Fitness-Challenge-Community">
     <App />
   </BrowserRouter>
 );
